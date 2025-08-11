@@ -1,0 +1,4 @@
+$(document).ready(function() {
+CucumberHTML.timelineItems.pushArray([{"id":"5ae1e82a-8370-4843-88cc-811800792647","feature":"Access Playground section on WishInfinite website","scenario":"Verify user enters text to the input Box","start":1754913510085,"group":1,"content":"","tags":"@smoketest,","end":1754913510110,"className":"failed"},{"id":"18afd784-bebb-4de0-b113-c4e5cdb5acdc","feature":"Access Playground section on WishInfinite website","scenario":"Verify Playground section is visible","start":1754913503877,"group":1,"content":"","tags":"@smoketest,","end":1754913510077,"className":"passed"}]);
+CucumberHTML.timelineGroups.pushArray([{"id":1,"content":"Thread[#1,main,5,main]"}]);
+});
